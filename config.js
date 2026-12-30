@@ -15,7 +15,7 @@ const SHOP = {
   ],
 
   // Your logo file, for example "images/logo.png". Empty shows the shop name.
-  logo: "",
+  logo: "images/logo.png",
 
   // Where the "Send order on Telegram" button goes. Empty hides the button.
   // A group invite link opens the group, and the customer pastes the order.
